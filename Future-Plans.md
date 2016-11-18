@@ -6,3 +6,4 @@ List:
 * Additional colors: adding green so I can have red and green LEDs blinking around for the holiday season
 * adding total time running and total time LEDs on
 * the above could be done by having another input and printing out afterwards, or by using some kind of data file
+* could also change the invert state percentage
