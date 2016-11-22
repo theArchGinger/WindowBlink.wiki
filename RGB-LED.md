@@ -1,10 +1,18 @@
-From 2.8-3.2V breadboard power supply:
+From 2.8-3.2V breadboard power supply: (individual)
 
 red 220 ohm 1.348V drop
 
 green 220 ohm .78V drop
 
 blue 220 ohm .867V drop
+
+(all on)
+
+red 220 ohm 1.352V drop
+
+green 220 ohm .786V drop
+
+blue 220 ohm .571V drop
 
 
 longest pin is GND
